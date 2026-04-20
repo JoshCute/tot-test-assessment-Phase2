@@ -1,0 +1,49 @@
+2026-04-16T17:12:34+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2026-04-16T17:12:34+00:00 WARNING Language override feed scheduling failed: Integration not configured. : {"flow_name":"language_override_feed","flow_step":"schedule_feed_generation"}
+2026-04-16T17:12:34+00:00 ERROR Error persisting error logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T17:12:52+00:00 NOTICE Unable to detect valid feed configuration: No catalog ID
+2026-04-16T17:12:52+00:00 NOTICE There was an error trying to get product set data in a catalog: Cannot create the API instance because the access token is missing.
+2026-04-16T17:12:52+00:00 ERROR ProductSetSync exception: exception_code : 0; exception_class : WooCommerce\Facebook\Framework\Api\Exception: exception_message : Cannot create the API instance because the access token is missing.; exception_trace : #0 C:\xampp\htdocs\tot-test\wp-content\plugins\facebook-for-woocommerce\includes\ProductSets\ProductSetSync.php(139): WC_Facebookcommerce->get_api()
+#1 C:\xampp\htdocs\tot-test\wp-content\plugins\facebook-for-woocommerce\includes\ProductSets\ProductSetSync.php(226): WooCommerce\Facebook\ProductSets\ProductSetSync->get_fb_product_set_id(Object(WP_Term))
+#2 C:\xampp\htdocs\tot-test\wp-content\plugins\facebook-for-woocommerce\includes\ProductSets\ProductSetSync.php(107): WooCommerce\Facebook\ProductSets\ProductSetSync->sync_all_wc_product_categories()
+#3 C:\xampp\htdocs\tot-test\wp-includes\class-wp-hook.php(341): WooCommerce\Facebook\ProductSets\ProductSetSync->sync_all_product_sets()
+#4 C:\xampp\htdocs\tot-test\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#5 C:\xampp\htdocs\tot-test\wp-includes\plugin.php(570): WP_Hook->do_action(Array)
+#6 C:\xampp\htdocs\tot-test\wp-content\plugins\woocommerce\packages\action-scheduler\classes\actions\ActionScheduler_Action.php(86): do_action_ref_array('facebook_for_wo...', Array)
+#7 C:\xampp\htdocs\tot-test\wp-content\plugins\woocommerce\packages\action-scheduler\classes\abstracts\ActionScheduler_Abstract_QueueRunner.php(103): ActionScheduler_Action->execute()
+#8 C:\xampp\htdocs\tot-test\wp-content\plugins\woocommerce\packages\action-scheduler\classes\ActionScheduler_QueueRunner.php(188): ActionScheduler_Abstract_QueueRunner->process_action(81, 'Async Request')
+#9 C:\xampp\htdocs\tot-test\wp-content\plugins\woocommerce\packages\action-scheduler\classes\ActionScheduler_QueueRunner.php(158): ActionScheduler_QueueRunner->do_batch(25, 'Async Request')
+#10 C:\xampp\htdocs\tot-test\wp-includes\class-wp-hook.php(341): ActionScheduler_QueueRunner->run('Async Request')
+#11 C:\xampp\htdocs\tot-test\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#12 C:\xampp\htdocs\tot-test\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#13 C:\xampp\htdocs\tot-test\wp-content\plugins\woocommerce\packages\action-scheduler\classes\ActionScheduler_AsyncRequest_QueueRunner.php(48): do_action('action_schedule...', 'Async Request')
+#14 C:\xampp\htdocs\tot-test\wp-content\plugins\woocommerce\includes\libraries\wp-async-request.php(147): ActionScheduler_AsyncRequest_QueueRunner->handle()
+#15 C:\xampp\htdocs\tot-test\wp-includes\class-wp-hook.php(341): WP_Async_Request->maybe_handle('')
+#16 C:\xampp\htdocs\tot-test\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#17 C:\xampp\htdocs\tot-test\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#18 C:\xampp\htdocs\tot-test\wp-admin\admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#19 {main}
+2026-04-16T17:15:46+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T17:20:26+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T17:25:28+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T17:30:52+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T17:34:01+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T17:39:07+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T17:45:21+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T17:50:21+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T17:54:24+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T17:59:12+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T18:03:53+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T18:08:49+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T18:14:37+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T18:20:38+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2026-04-16T18:20:38+00:00 WARNING Language override feed scheduling failed: Integration not configured. : {"flow_name":"language_override_feed","flow_step":"schedule_feed_generation"}
+2026-04-16T18:20:38+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T18:24:07+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T18:29:34+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T18:34:32+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T18:40:04+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T18:44:42+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T18:50:34+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T18:54:30+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-16T18:59:26+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []

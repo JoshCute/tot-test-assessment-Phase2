@@ -1,0 +1,15 @@
+2026-04-20T08:18:42+00:00 INFO Payment gateway enabled: "Cash on delivery"
+2026-04-20T08:41:20+00:00 INFO Processing Order id 21 to send Whatsapp Utility messages
+2026-04-20T08:41:20+00:00 INFO Customer Events Post API call for Order id 21 skipped due to missing Order info
+2026-04-20T08:44:09+00:00 INFO Processing Order id 22 to send Whatsapp Utility messages
+2026-04-20T08:44:09+00:00 INFO Customer Events Post API call for Order id 22 skipped due to missing Order info
+2026-04-20T08:52:46+00:00 INFO Processing Order id 23 to send Whatsapp Utility messages
+2026-04-20T08:52:46+00:00 INFO Customer Events Post API call for Order id 23 skipped due to missing Order info
+2026-04-20T14:07:54+00:00 INFO Processing Order id 24 to send Whatsapp Utility messages
+2026-04-20T14:07:55+00:00 INFO Customer Events Post API call for Order id 24 skipped due to missing Order info
+2026-04-20T14:51:16+00:00 INFO Processing Order id 34 to send Whatsapp Utility messages
+2026-04-20T14:51:16+00:00 INFO Customer Events Post API call for Order id 34 skipped due to missing Order info
+2026-04-20T15:26:23+00:00 INFO Processing Order id 35 to send Whatsapp Utility messages
+2026-04-20T15:26:23+00:00 INFO Customer Events Post API call for Order id 35 skipped due to missing Order info
+2026-04-20T17:32:48+00:00 INFO Processing Order id 39 to send Whatsapp Utility messages
+2026-04-20T17:32:48+00:00 INFO Customer Events Post API call for Order id 39 skipped due to missing Order info
